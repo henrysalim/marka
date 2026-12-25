@@ -1,0 +1,3 @@
+import MarkaApp
+
+MarkaApplication.run()
